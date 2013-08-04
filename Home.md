@@ -6,6 +6,10 @@ Please feel free to edit anything you like here if you feel it makes it better. 
 
 These sections should be listed by topic.
 
+## Simple Tasks
+
+[Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw)
+
 ## TriplePlay
 
 tripleplay-animator-guide
