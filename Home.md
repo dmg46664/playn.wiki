@@ -8,7 +8,7 @@ These sections should be listed by topic.
 
 ## Simple Tasks
 
-[Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw)
+[Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
 
 ## TriplePlay
 
