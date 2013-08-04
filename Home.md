@@ -10,7 +10,7 @@ These sections should be listed by topic.
 
 * [Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
 * [Loading custom resources](https://groups.google.com/forum/#!topic/playn/cEqoPl_bnU8) [forum]
-* [Exiting the app](https://groups.google.com/forum/#!topic/playn/yVvEALcdOwQ) [forum]
+* [Exiting the app](https://groups.google.com/forum/#!topic/playn/yVvEALcdOwQ) [forum] [more](https://groups.google.com/forum/#!searchin/playn/exit$20quit)
 
 ## GameLoop/Layers advice
 
