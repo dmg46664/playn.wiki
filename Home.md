@@ -4,7 +4,7 @@ Please feel free to edit anything you like here if you feel it makes it better. 
 
 # Index
 
-These sections should be listed by topic.
+These sections should be listed by topic. It's intended to be a very long scrolling page, which is easier to navigate than many hidden or subpages.
 
 ## Simple Tasks
 
