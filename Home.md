@@ -8,20 +8,20 @@ These sections should be listed by topic.
 
 ## Simple Tasks
 
-[Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
-[Loading custom resources](https://groups.google.com/forum/#!topic/playn/cEqoPl_bnU8) [forum]
-[Exiting the app](https://groups.google.com/forum/#!topic/playn/yVvEALcdOwQ) [forum]
+* [Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
+* [Loading custom resources](https://groups.google.com/forum/#!topic/playn/cEqoPl_bnU8) [forum]
+* [Exiting the app](https://groups.google.com/forum/#!topic/playn/yVvEALcdOwQ) [forum]
 
 ## GameLoop/Layers advice
 
-[Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
-[Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
+* [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
+* [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
 
 ## TriplePlay
 
-tripleplay-animator-guide
+* tripleplay-animator-guide
 
 ##iOS
 
-[Alternatives to Xamarin](https://groups.google.com/forum/#!topic/playn/XIaXu7wouD4) [forum]
-[iOS Achievements](https://groups.google.com/forum/#!topic/playn/yq9hCKWoDwg) [forum]
+* [Alternatives to Xamarin](https://groups.google.com/forum/#!topic/playn/XIaXu7wouD4) [forum]
+* [iOS Achievements](https://groups.google.com/forum/#!topic/playn/yq9hCKWoDwg) [forum]
