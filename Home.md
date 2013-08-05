@@ -19,7 +19,7 @@ These sections should be listed by topic. It's intended to be a very long scroll
 
 ## TriplePlay
 
-* tripleplay-animator-guide
+* [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide) [guide]
 
 ##iOS
 
