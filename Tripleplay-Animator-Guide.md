@@ -8,7 +8,9 @@ Lets start with AnimDemo. AnimDemo is a screen where you see a sphere going righ
 
 
 Below is a graphical representation of how the Animator instance is configured after AnimDemo.createIface() runs. Purple represents once off Actions that don’t require any amount of time to run. Blue represents Animations that have a duration. Gray is the user event. Yellow is an AnimGroup which allows animations to be added in parallel.
-# FIRST PICTURE HERE
+
+![Animator Time](https://raw.github.com/wiki/dmg46664/playn/Tripleplay-Animator-Guide/animtorTime.png)
+
 **Note**:
 It’s important to note that for the AnimGroups in the AnimDemo.java example, had an iterator been passed into the loop in the method dropBalls() , then none of the tweening would have happened in parallel. It’s due to the fact that each call in the loop starts with _group_. that the chaining happens in parallel.
 
@@ -21,7 +23,9 @@ anim.addAt(layer, circle, 50, 100).then().repeat(circle).tweenX(circle)
 * The addAt() registers an Animation.Action to take place when the animation starts. The action in question will add the circle ImageLayer to the GroupLayer layer and then the circle’s translation will be set to 50, 100 . 
 * Note: The original animator is not returned by this function so understanding which object is returned and what you are stitching together is useful to keep track of. Instead, what is returned from addAt() is the Animation.Action on which we then call then() . Given that function chaining here is not on the original animator, what we will be doing from this point is stacking animations back to back that will wait for the previous to finish before the next begins.
 * then() creates a second temporary AnimBuilder (_anim_ being the first) and returns it. Its function is merely to allow for a convenient way to chain new animations together. It will be garbage collected when the chain is complete.
-# SECOND PICTURE HERE
+
+![Animator Path](https://raw.github.com/wiki/dmg46664/playn/Tripleplay-Animator-Guide/animtorPath.png)
+
 **We are assuming the last blue line is correct**.
 
 ### Notes on Animation
