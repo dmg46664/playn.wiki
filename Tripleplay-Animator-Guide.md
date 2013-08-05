@@ -37,9 +37,13 @@ Why does apply(Animator, float) pass in an unused animator? We suspect this is b
 
 ### Additional Notes on Animator
 There are three lists for animations:
+
 __anims_ : Currently active animations
+
 __nanims_ : Dormant animations yet to be initialized
+
 __barriers_ (which have their own accumulation list)
+
 (accum can point to _nanims list or _barriers)
 
 ### Notes on Clock
