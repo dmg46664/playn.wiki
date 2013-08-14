@@ -17,8 +17,9 @@ It’s important to note that for the AnimGroups in the AnimDemo.java example, h
 Now lets look at what’s actually happening when you issue a set of commands.
 Consider the following code in AnimDemo.java:
 ```java
-anim.addAt(layer, circle, 50, 100).then().repeat(circle).tweenX(circle)
-.to(width-150).in(1000).easeInOut().then().tweenX(circle).to(50).in(1000).easeInOut();
+anim.addAt(layer, circle, 50, 100).then().
+  repeat(circle).tweenX(circle).to(width-150).in(1000).easeInOut().then().
+  tweenX(circle).to(50).in(1000).easeInOut();
 ```
 * The addAt() registers an Animation.Action to take place when the animation starts. The action in question will add the circle ImageLayer to the GroupLayer layer and then the circle’s translation will be set to 50, 100 . 
 * Note: The original animator is not returned by this function so understanding which object is returned and what you are stitching together is useful to keep track of. Instead, what is returned from addAt() is the Animation.Action on which we then call then() . Given that function chaining here is not on the original animator, what we will be doing from this point is stacking animations back to back that will wait for the previous to finish before the next begins.
