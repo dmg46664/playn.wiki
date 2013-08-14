@@ -25,7 +25,7 @@ These sections should be listed by topic. It's intended to be a very long scroll
 
 ## Open GL
 
-* [GL Canvas](https://github.com/dmg46664/playn/wiki/GLShader) [guide]
+* [GLShader](https://github.com/dmg46664/playn/wiki/GLShader), understanding how to do some of your own gl drawing within the PlayN framework [guide]
 
 ##iOS
 
