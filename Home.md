@@ -21,7 +21,7 @@ These sections should be listed by topic. It's intended to be a very long scroll
 
 ## TriplePlay
 
-* [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide) [guide]
+* [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide), basically you shouldn't be writing your own scheduler. [guide]
 
 ## Open GL
 
