@@ -2,9 +2,11 @@
 
 Please feel free to edit anything you like here if you feel it makes it better. I think you need a github account in order to edit, and then away you go :-)
 
+I've always thought that documentation should be iterative and fun. [This is the best example of documentation I've seen on a complex topic](http://web.mit.edu/kerberos/dialogue.html). So feel free to add personality.
+
 # Index
 
-These sections should be listed by topic. It's intended to be a very long scrolling page, which is easier to navigate than many hidden or subpages.
+These sections should be listed by topic. It's intended to be a very long scrolling page, which is easier to navigate than many hidden subpages.
 
 ## Simple Tasks
 
@@ -21,7 +23,16 @@ These sections should be listed by topic. It's intended to be a very long scroll
 
 * [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide) [guide]
 
+## Open GL
+
+* [GL Canvas](https://github.com/dmg46664/playn/wiki/GLShader) [guide]
+
 ##iOS
 
 * [Alternatives to Xamarin](https://groups.google.com/forum/#!topic/playn/XIaXu7wouD4) [forum]
 * [iOS Achievements](https://groups.google.com/forum/#!topic/playn/yq9hCKWoDwg) [forum]
+
+##Tools
+
+* [flump](http://threerings.github.io/flump/), flash based animation framework [link]
+* [flumpkit](https://github.com/dmg46664/flumpkit), flump tools for blender and gimp [link]
