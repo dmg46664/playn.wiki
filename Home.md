@@ -27,10 +27,15 @@ These sections should be listed by topic. It's intended to be a very long scroll
 
 * [GLShader](https://github.com/dmg46664/playn/wiki/GLShader), understanding how to do some of your own gl drawing within the PlayN framework [guide]
 
+##Sound
+
+* [Sound management problems](https://groups.google.com/forum/#!topic/playn/ELJDgcuzT4Y) [forum]
+
 ##iOS
 
 * [Alternatives to Xamarin](https://groups.google.com/forum/#!topic/playn/XIaXu7wouD4) [forum]
 * [iOS Achievements](https://groups.google.com/forum/#!topic/playn/yq9hCKWoDwg) [forum]
+* [Flurry integration](https://groups.google.com/forum/#!topic/playn/ltXaat-Qwr4)
 
 ##Tools
 
