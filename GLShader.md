@@ -111,6 +111,31 @@ Perhaps you're like me and although you're familiar with OpenGL you generally do
 
 [Link]
 
+## A section about Attributes.
+
+So [after questions in the forum](https://groups.google.com/d/msg/playn/X2t4FNZ5dbc/FmJMEUGu1CoJ), I thought I'd start a section about PlayN's attributes (odds and ends).
+
+The question was  "why we should set stride as argument to bind method, because I thought I had settled when created Attrib variable?"
+
+The answer (I think) is because OpenGL is designed to be a swiss army knife. PlayN is simply faithfully wrapping the opengl api to expose this swiss army knife functionality as best it can given it's own concerns. This is the best way to future-proof as PlayN decides to expose more functionality.
+
+I think in gl you can reuse VAOs and VBOs with different shaders OR for efficiency, you may also decide to pack different non-congruent data inside the same VBO.
+
+So consider 
+```
+Shader1:
+  vec3 gg,
+  vec2 hh
+
+Shader2:
+  vec2 kk
+
+Float Buffer X = [0,0,0,1,1    ,2,2,2,3,3     ,4,4 ,5,5 ,6,6 ,7,7] //meaningless data
+                 {    A   }    {    B    }    {C}   {D}  {E}  {F}
+```
+So in a single float buffer X we might send A & B to Shader1, and C,D,E&F to Shader2.
+OpenGL has no way of knowing ahead of time that this is the case, so each time we bind to Shader1, we set a stride of 20 (5 x 4 bytes per float), and then the offset positions for gg and hh. Likewise we have to reset the stride when binding the samer buffer for Shader2.
+
 ## Concluding thoughts
 
 
