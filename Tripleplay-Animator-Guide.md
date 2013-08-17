@@ -1,6 +1,8 @@
 ### Understanding the Animator
 The tripleplay.Animator should be used for scheduling all your animations. It’s thus a vital class to understand as every game likely has animations and other actions that need to be scheduled and reinventing the wheel is never a great idea. Its best to start with an example.
 
+Having said that, there are currently limitations in how far the current implementation will take you. [Read a discussion here of said limitations.](https://groups.google.com/d/msg/playn/xkesFfuIYlw/ak_vQcekT90J)
+
 ### Understanding the examples
 Lets start with AnimDemo. AnimDemo is a screen where you see a sphere going right then left at the top of the screen and other smaller spheres “dropping” at the bottom of the screen. You’ll notice that AnimDemo extends AnimScreen. AnimScreen contains a single instance of Animator. In general you’d only have one instance of Animator for your whole app. You would use this single instance for scheduling all your animations and time related activity. The Animator extends AnimBuilder. The documentation for AnimBuilder is misleading. Its used for registering parallel (not single) chains of animations.
 
