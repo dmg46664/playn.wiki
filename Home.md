@@ -13,6 +13,7 @@ These sections should be listed by topic. It's intended to be a very long scroll
 * [Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
 * [Loading custom resources](https://groups.google.com/forum/#!topic/playn/cEqoPl_bnU8) [forum]
 * [Exiting the app](https://groups.google.com/forum/#!topic/playn/yVvEALcdOwQ) [forum] [more](https://groups.google.com/forum/#!searchin/playn/exit$20quit)
+* [Loading custom fonts](http://stackoverflow.com/questions/10309227/for-playn-can-someone-provide-a-simple-code-example-showing-how-to-load-a-font) [stackoverflow]
 
 ## GameLoop/Layers advice
 
