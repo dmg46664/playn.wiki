@@ -20,7 +20,14 @@ Are you supposed to only create one interface? Ideally yes, but if you have sepa
 As is described in the documentation, the Group element is used for containing other elements and laying them out according to a layout-policy.
 
 ##Understanding tripleplay.ui.Layout :
-Layouts of any UI framework can be confusing, depending on your expectation, given other systems you may have used. Use the BoundaryDrawer.java (see link: githublink )tool to demonstrate how your code displays the Roots, Groups and different types of layers.
+Layouts of any UI framework can be confusing, depending on your expectation, given other systems you may have used. Use the BoundaryDrawer.java tool (haven't yet posted it, it draws nested groups in different colours), to demonstrate how your code displays the Roots, Groups and different types of layers.
+
+Tripleplay uses the Layout class to define a set of constraints (layout policy).
+It then has a LayoutData which as far as I can tell is kind of an *instantiation* of a particular Layout which is responsible for computing the size of that element/group given it's context.
+
+_?? How does preferredSize affect things ??_
+
+_?? How does validation? computeSize()? layout()? affect things ??_
 
 ##Understanding tripleplay.ui.layout.AxisLayout :
 
