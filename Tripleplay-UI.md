@@ -1,4 +1,3 @@
-##UI Widget Layout (eg Menu Section
 TriplePlay uses PlayN’s API so make sure you’re familiar with the various rendering types before continuing.
 ( src: https://developers.google.com/playn/devguide/rendering )
 
@@ -32,30 +31,60 @@ _?? How does preferredSize affect things ??_
 
 _?? How does validation? computeSize()? layout()? affect things ??_
 
-
+####Example part 1.
 Let's start with an example.
 
 ```java
-//in the init
+//in the init()
 GroupLayer layer = graphics().createGroupLayer();
 iface = new Interface(); //used to take in delegate as argument
 Stylesheet sheet = SimpleStyles.newSheet();
 Root root = iface.createRoot(AxisLayout.vertical().gap(5), sheet);
-layer.add(root.layer);
 root.addStyles(Style.HALIGN.left);
+layer.add(root.layer);
+```
+The important things to notice here is we create an Interface, use it to create a Root with a vertical layout. We also add a style to the root (which is essentially a constraint.. the demarcation between styles and constraints is not crystal clear).
 
+Finally we add the Root's layer to a GroupLayer which we add to the scene.
+
+The most complicated code that is called so far is the root.addStyles(...), but this only really creates a new style bindings object the element in question (in this case the Root).
+
+Nothing so far has actually really happened, except for a PlayN layer that has been created on behalf of the root.
+
+```java
+//continuing in init()
 Group group = new Group(new AxisLayout.Horizontal());
 root.add(group);
 group.add(new Button("A"));
 group.add(new Button("B"));
 group.add(new Button("C"));
-
-PlayN.graphics().rootLayer().add(layer);
-root.pack();
-
 ```
 
+This creates a Group and a series of buttons. Much like the code above, very little has actually happened yet. The button's text is specified, but not yet created. See part 2 below for an explanation of how the wiring of the button works.
+
+```java
+//finally in init()
+PlayN.graphics().rootLayer().add(layer);
+root.pack();
+```
+
+####part 2
+
+```java
+/** Creates a button with the supplied text and icon. */
+    public Button (String text, Icon icon) {
+        this.text.update(text);
+        this.icon.update(icon);
+        this.text.connect(textDidChange());
+        this.icon.connect(iconDidChange());
+    }
+```
+What exactly is happening here? We do know that the layerings/styles etc of the button have not been manifested yet.
+
+####Part 3
 
 ###Understanding tripleplay.ui.layout.AxisLayout
 
+###Extra notes
 
+[A thread on attempting to animate buttons](https://groups.google.com/d/msg/playn/2g5yLWFefHU/C8DEl2JozkgJ)
