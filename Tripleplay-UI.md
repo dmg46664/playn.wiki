@@ -79,7 +79,9 @@ root.pack();
         this.icon.connect(iconDidChange());
     }
 ```
-What exactly is happening here? We do know that the layerings/styles etc of the button have not been manifested yet.
+What exactly is happening here? We do know that the layerings/styles etc of the button have not been manifested yet (except for the icon which would have been created as a layer).
+
+If this stuff here looks freaky apon inspection... it's because it is! You'll see lots of [UnitSlots in the tripleplay ui code which hark from the react library](https://github.com/threerings/react/wiki). The value of [functional-reactive-programming... I'm not quite sure yet. More research needed](http://elm-lang.org/learn/What-is-FRP.elm) 
 
 ####Part 3
 
