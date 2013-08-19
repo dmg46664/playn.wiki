@@ -27,6 +27,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 ## TriplePlay
 
 * [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide), basically you shouldn't be writing your own scheduler. [guide]
+* [Tripleplay UI](https://github.com/dmg46664/playn/wiki/Tripleplay-UI), a work in progress. [guide]
 
 ## Open GL
 
