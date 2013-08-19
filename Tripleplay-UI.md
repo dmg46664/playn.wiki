@@ -91,6 +91,18 @@ I've done some very light searching for more complex examples of combining strea
 
 ####Part 3
 
+```java
+root.pack();
+```
+	
+root.pack() then
+* calls root.pack(0,0) which sets the preferredSize of the root to (0,0) _What does that mean?_ 
+* then pack calls .setSize(0,0) _Why 0,0? Does this make sense?_
+* then setSize() calls invalidate() which sets a VALID flag to false. (Love the way these flags are implemented, awesome!)
+* apon which invalidate sets preferredSize to null! Nothing like destroying objects one has just created...
+
+So basically pack, sets the size of the root to (0,0) and makes it invalid. Still not much has happened yet. The saga continues in part 4.
+
 ###Understanding tripleplay.ui.layout.AxisLayout
 
 ###Extra notes
