@@ -40,9 +40,13 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 
 * [Alternatives to Xamarin](https://groups.google.com/forum/#!topic/playn/XIaXu7wouD4) [forum]
 * [iOS Achievements](https://groups.google.com/forum/#!topic/playn/yq9hCKWoDwg) [forum]
-* [Flurry integration](https://groups.google.com/forum/#!topic/playn/ltXaat-Qwr4)
+* [Flurry integration](https://groups.google.com/forum/#!topic/playn/ltXaat-Qwr4) [forum]
 
 ##Tools
 
 * [flump](http://threerings.github.io/flump/), flash based animation framework [link]
 * [flumpkit](https://github.com/dmg46664/flumpkit), flump tools for blender and gimp [link]
+
+##Helpful articles
+
+* [Summary of java gaming libraries in the playn ecosystem](http://paulgestwicki.blogspot.com/2013/06/helpful-java-libraries-notes-from-my.html) [blog]
