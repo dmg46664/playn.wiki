@@ -8,6 +8,8 @@ I've always thought that documentation should be iterative and fun. [This is the
 
 These sections should be listed by topic. It's intended to be a very long scrolling page, which is easier to navigate than many hidden subpages.
 
+Here is also an index of the [official PlayN Wiki](https://code.google.com/p/playn/w/list).
+
 ## Simple Tasks
 
 * [Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
@@ -17,6 +19,7 @@ These sections should be listed by topic. It's intended to be a very long scroll
 
 ## GameLoop/Layers advice
 
+* [Game Loop Explanation](https://code.google.com/p/playn/wiki/GameLoop) [official]
 * [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
 * [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
 
