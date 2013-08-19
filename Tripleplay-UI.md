@@ -103,7 +103,7 @@ root.pack() then
 
 So basically pack, sets the size of the root to (0,0) and makes it invalid. Still not much has happened yet. The saga continues in part 4.
 
-Part 4
+####Part 4
 
 Note, none of the children widgets have thus far been laid out.
 
