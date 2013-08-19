@@ -50,4 +50,12 @@ __barriers_ (which have their own accumulation list)
 (accum can point to _nanims list or _barriers)
 
 ### Notes on Clock
-.time() gives us the current elapsed time in milliseconds since starting the game. Don’t be confused if you take a look at the code by its constituent parts. The currentTime is calculated by its elapsed integer time of the last update with the float millisecond offset added to it to make up the current paint() .
+If you want to use the Clock. The first thing you have to do is make sure it has the correct time. In order to do this, before you use the Clock in either
+the paint() or update(), you have to make sure its time is set correctly in either of those two methods by calling Clock.paint() in paint() and
+Clock.update() in update().
+
+If you're not planning to simply pass on the Clock to something else and actually want to use it in your code,
+you do have to care about what information you can get back from the Clock using its fields or methods and why that information is useful.
+
+How the Clock's internal fields get set, you really do not have to care about. The code in update() and paint() of Clock can be a little confusing. 
+Remember, the Clock only sets the current time, but can query that time in different ways based on its constituent parts. The current time, as a float, is made up of the addition of two parts. The first part is the integer time in milliseconds since the start of the game to the last update(). The second part is the time difference in milliseconds, as a float, between the last update() and the current paint().
