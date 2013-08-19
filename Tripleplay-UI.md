@@ -81,7 +81,7 @@ root.pack();
 ```
 What exactly is happening here? We do know that the layerings/styles etc of the button have not been manifested yet (except for the icon which would have been created as a layer).
 
-If this stuff here looks freaky apon inspection... it's because it is! You'll see lots of [UnitSlots in the tripleplay ui code which hark from the react library](https://github.com/threerings/react/wiki). The value of [functional-reactive-programming... I'm not quite sure yet. More research needed](http://elm-lang.org/learn/What-is-FRP.elm)
+If this stuff here looks freaky apon inspection... it's because it is! You'll see lots of [UnitSlots in the tripleplay ui code which hark from the react library](https://github.com/threerings/react/wiki). [Here is an overview guide]() and there are also some youtube vids if you search for them. The value of [functional-reactive-programming... I'm not quite sure yet. More research needed](http://stackoverflow.com/questions/13341937/whats-the-status-of-current-functional-reactive-programming-implementations)
 
 From a cheat sheet perspective, always remember that there are types of objects that emit events: Signals emit one time events. Values emit events when their value gets changed. 
 
