@@ -103,6 +103,40 @@ root.pack() then
 
 So basically pack, sets the size of the root to (0,0) and makes it invalid. Still not much has happened yet. The saga continues in part 4.
 
+Part 4
+
+Note, none of the children widgets have thus far been laid out.
+
+```java
+	@Override
+	public void update(int delta) {
+		clock.update(delta);
+		iface.update(delta);
+
+	}
+```
+Next we have iface.update(), but since the example above puts no tasks onto the interface, this update call is of no use to to us. Still nothing has happened.
+
+```java
+	@Override
+	public void paint(float alpha) {
+		clock.paint(alpha);
+		iface.paint(clock);
+	}
+```
+
+The meat of the layout happens in .paint().
+* First it makes sure that all the roots are valid by calling root.validate() for each root.
+* This in turn calls Element.layout() on our root if the state of the root is invalid (which is the case for our example).
+
+If the .paint() is just meat, then the Element.layout() is prime steak. 
+* It is responsible for creating the various kinds of backgrounds for all subclasses of Element. 
+* It also creates a LayoutData. As mentioned above, LayoutData is kind of an instantiation of a Layout, in so far as it has an actual field Background bg, which it can use for measurements.
+
+_Perhaps we need a section detailing how Background, Element._bginst, Background.Instance, ldata.bg, Ref<Background.Instance are put together?_
+
+_How do ldata.bg.insets work?_
+
 ###Understanding tripleplay.ui.layout.AxisLayout
 
 ###Extra notes
