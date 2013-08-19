@@ -19,7 +19,8 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 
 ## GameLoop/Layers advice
 
-* [Game Loop Explanation](https://code.google.com/p/playn/wiki/GameLoop) [official]
+* [Game Loop Explanation](https://code.google.com/p/playn/wiki/GameLoop) before the Clock was added [official]
+* [Game.Default and Clock](https://groups.google.com/forum/#!topic/playn/618W27Ia-s4) when the Clock was added [forum]
 * [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
 * [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
 
