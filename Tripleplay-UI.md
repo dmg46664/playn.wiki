@@ -98,12 +98,10 @@ root.pack();
 root.pack() then
 * calls root.pack(0,0) which sets the preferredSize of the root to (0,0) _What does that mean?_ 
 * then pack calls .setSize(0,0) _Why 0,0? Does this make sense?_
-* then setSize() calls invalidate() which sets a VALID flag to false. (Love the way these flags are implemented, awesome!)
+* then setSize() calls invalidate() which sets a VALID flag to false. (Love the way these flags are implemented, awesome pattern!)
 * apon which invalidate sets preferredSize to null! Nothing like destroying objects one has just created...
 
-So basically pack, sets the size of the root to (0,0) and makes it invalid. Still not much has happened yet. The saga continues in part 4.
-
-####Part 4
+So basically pack, sets the size of the root to (0,0) and makes it invalid. Still not much has happened yet. 
 
 Note, none of the children widgets have thus far been laid out.
 
@@ -115,7 +113,9 @@ Note, none of the children widgets have thus far been laid out.
 
 	}
 ```
-Next we have iface.update(), but since the example above puts no tasks onto the interface, this update call is of no use to to us. Still nothing has happened.
+Next we have iface.update(), but since the example above puts no tasks onto the interface, this update call is of no use to to us. Still nothing has happened. The saga continues in part 4.
+
+####Part 4
 
 ```java
 	@Override
@@ -129,7 +129,7 @@ The meat of the layout happens in .paint().
 * First it makes sure that all the roots are valid by calling root.validate() for each root.
 * This in turn calls Element.layout() on our root if the state of the root is invalid (which is the case for our example).
 
-If the .paint() is just meat, then the Element.layout() is prime steak. 
+If the .paint() is just meat, then the **Element.layout()** is prime steak. 
 * It is responsible for creating the various kinds of backgrounds for all subclasses of Element. 
 * It also creates a LayoutData. As mentioned above, LayoutData is kind of an instantiation of a Layout, in so far as it has an actual field Background bg, which it can use for measurements.
 
