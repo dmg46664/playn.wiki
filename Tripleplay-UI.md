@@ -96,17 +96,22 @@ So I had initially been exploring the code, stepping into things, trying to keep
 ```java
 Game.Default.init()
     Element Constructor [class tripleplay.ui.Root]
+ Element.addStyles(..) [class tripleplay.ui.Root]
    Element.invalidate() [class tripleplay.ui.Root]
    Element Constructor [class tripleplay.ui.Group]
+ Elements.add(..) [class tripleplay.ui.Root]
      Element.invalidate() [class tripleplay.ui.Group]
   Element.invalidate() [class tripleplay.ui.Root]
       Element Constructor [class tripleplay.ui.Button]
+ Elements.add(..) [class tripleplay.ui.Group]
     Element.invalidate() [class tripleplay.ui.Button]
   Element.invalidate() [class tripleplay.ui.Group]
       Element Constructor [class tripleplay.ui.Button]
+ Elements.add(..) [class tripleplay.ui.Group]
     Element.invalidate() [class tripleplay.ui.Button]
   Element.invalidate() [class tripleplay.ui.Group]
       Element Constructor [class tripleplay.ui.Button]
+ Elements.add(..) [class tripleplay.ui.Group]
     Element.invalidate() [class tripleplay.ui.Button]
   Element.invalidate() [class tripleplay.ui.Group]
  Root.pack()
@@ -143,8 +148,8 @@ Game.Default.init()
 
 Then when the paint method is called, the actual layout begins.
 
-```
- Game.Default.paint()
+```java
+Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
      Element.layout() [class tripleplay.ui.Root]
      Element.layout() instantiate a background
@@ -152,7 +157,7 @@ Then when the paint method is called, the actual layout begins.
        Vertical.layout()
           Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
          Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
-          Element.invalidate()
+          Element.invalidate() [class tripleplay.ui.Group]
        Element.validate() [class tripleplay.ui.Group]
         Element.layout() [class tripleplay.ui.Group]
         Element.layout() instantiate a background
@@ -162,11 +167,11 @@ Then when the paint method is called, the actual layout begins.
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
-             Element.invalidate()
+             Element.invalidate() [class tripleplay.ui.Button]
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
-             Element.invalidate()
+             Element.invalidate() [class tripleplay.ui.Button]
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
-             Element.invalidate()
+             Element.invalidate() [class tripleplay.ui.Button]
           Element.validate() [class tripleplay.ui.Button]
             Element.layout() [class tripleplay.ui.Button]
             Element.layout() instantiate a background
@@ -182,23 +187,18 @@ Then when the paint method is called, the actual layout begins.
     Element.validate() [class tripleplay.ui.Root]
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
- Game.Default.paint()
-    Element.validate() [class tripleplay.ui.Root]
- Game.Default.paint()
-    Element.validate() [class tripleplay.ui.Root]
- Game.Default.paint()
 ```
 
 as you can see at the end it's merely painting, checking for validation with nothing to do.
 
 If you press down on a button the following happens.
 
-```
+```java
 JavaPointer.onMouseDown()
             Button.onPress() SELECTED
-              Element.invalidate()
-               Element.invalidate()
-                Element.invalidate()
+              Element.invalidate() [class tripleplay.ui.Button]
+               Element.invalidate() [class tripleplay.ui.Group]
+                Element.invalidate() [class tripleplay.ui.Root]
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
      Element.layout() [class tripleplay.ui.Root]
@@ -246,16 +246,15 @@ JavaPointer.onMouseDown()
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
  Game.Default.paint()
-    Element.validate() [class tripleplay.ui.Root]
 ```
 
 and when you release the mouse button
 
-```
+```java
 JavaPointer.onMouseUp
-             Element.invalidate()
-              Element.invalidate()
-               Element.invalidate()
+             Element.invalidate() [class tripleplay.ui.Button]
+              Element.invalidate() [class tripleplay.ui.Group]
+               Element.invalidate() [class tripleplay.ui.Root]
              Button.onClick()
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
