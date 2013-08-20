@@ -124,18 +124,21 @@ Game.Default.init()
             ElementsLayoutData.computeSize()
              Horizontal.computeSize()
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
                   end of TextWidget.computeSize() Hint:-12.0,-7.0 Size:12.765625,21.6015625
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 0.0, 0.0 Size:25.0,29.0
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
                   end of TextWidget.computeSize() Hint:-12.0,-7.0 Size:11.828125,21.6015625
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 0.0, 0.0 Size:24.0,29.0
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
@@ -145,11 +148,12 @@ Game.Default.init()
     Element.preferredSize() (end)  [class tripleplay.ui.Root]  Hint: 0.0, 0.0 Size:84.0,29.0
     Element.invalidate() [class tripleplay.ui.Root]
 ```
+Note that although sizes have been calculated, and even the playn.core.TextLayout has been created when the TextLayoutData was constructed, no actual playn layers have so far been created.
 
 Then when the paint method is called, the actual layout begins.
 
 ```java
-Game.Default.paint()
+ Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
      Element.layout() [class tripleplay.ui.Root]
      Element.layout() instantiate a background
@@ -157,6 +161,7 @@ Game.Default.paint()
        Vertical.layout()
           Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
          Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
+        Layout.setBounds()
           Element.invalidate() [class tripleplay.ui.Group]
        Element.validate() [class tripleplay.ui.Group]
         Element.layout() [class tripleplay.ui.Group]
@@ -167,29 +172,34 @@ Game.Default.paint()
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
+           Layout.setBounds()
              Element.invalidate() [class tripleplay.ui.Button]
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
+           Layout.setBounds()
              Element.invalidate() [class tripleplay.ui.Button]
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
+           Layout.setBounds()
              Element.invalidate() [class tripleplay.ui.Button]
           Element.validate() [class tripleplay.ui.Button]
             Element.layout() [class tripleplay.ui.Button]
             Element.layout() instantiate a background
+              TextWidget.updateTextGlyph()
           Element.validate() [class tripleplay.ui.Button]
             Element.layout() [class tripleplay.ui.Button]
             Element.layout() instantiate a background
+              TextWidget.updateTextGlyph()
           Element.validate() [class tripleplay.ui.Button]
             Element.layout() [class tripleplay.ui.Button]
-            Element.layout() instantiate a background
- Game.Default.paint()
-    Element.validate() [class tripleplay.ui.Root]
+            Element.layout() instantiate a background  //<--------- background created
+              TextWidget.updateTextGlyph()             //<--------- text created.
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
 ```
+Here all the layout is done, and at the end the actual ui playn elements are actually created.
 
-as you can see at the end it's merely painting, checking for validation with nothing to do.
+After that it's merely painting, checking for validation with nothing to do.
 
 If you press down on a button the following happens.
 
@@ -209,18 +219,21 @@ JavaPointer.onMouseDown()
             ElementsLayoutData.computeSize()
              Horizontal.computeSize()
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
                   end of TextWidget.computeSize() Hint:72.0,22.0 Size:12.765625,21.6015625
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
                   end of TextWidget.computeSize() Hint:72.0,22.0 Size:11.828125,21.6015625
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
@@ -228,6 +241,7 @@ JavaPointer.onMouseDown()
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
           Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
          Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
+        Layout.setBounds()
        Element.validate() [class tripleplay.ui.Group]
         Element.layout() [class tripleplay.ui.Group]
          ElementsLayoutData.layout() [class tripleplay.ui.Elements$ElementsLayoutData] args :0.0, 0.0, 84.0, 29.0
@@ -236,16 +250,21 @@ JavaPointer.onMouseDown()
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
+           Layout.setBounds()
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
+           Layout.setBounds()
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
+           Layout.setBounds()
           Element.validate() [class tripleplay.ui.Button]
           Element.validate() [class tripleplay.ui.Button]
           Element.validate() [class tripleplay.ui.Button]
             Element.layout() [class tripleplay.ui.Button]
-            Element.layout() instantiate a background
+            Element.layout() instantiate a background  //<--------- the mouse down effect
+              TextWidget.updateTextGlyph()             //<--------- text recreated in case
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
  Game.Default.paint()
+    Element.validate() [class tripleplay.ui.Root]
 ```
 
 and when you release the mouse button
@@ -268,6 +287,7 @@ JavaPointer.onMouseUp
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
                 Element.preferredSize (start) currently has a null value
+                   new TextLayoutData() [creates text for button]
                  Element.computeSize() [class tripleplay.ui.Button] Insets:12.0,7.0
                   TextWidget.computeSize() [class tripleplay.ui.TextWidget$TextLayoutData]
                    TextWidget.addTextSize()
@@ -275,6 +295,7 @@ JavaPointer.onMouseUp
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
           Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
          Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 84.0, 29.0 Size:84.0,29.0
+        Layout.setBounds()
        Element.validate() [class tripleplay.ui.Group]
         Element.layout() [class tripleplay.ui.Group]
          ElementsLayoutData.layout() [class tripleplay.ui.Elements$ElementsLayoutData] args :0.0, 0.0, 84.0, 29.0
@@ -283,15 +304,17 @@ JavaPointer.onMouseUp
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
              Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
+           Layout.setBounds()
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:24.0,29.0
+           Layout.setBounds()
             Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 84.0, 29.0 Size:25.0,29.0
+           Layout.setBounds()
           Element.validate() [class tripleplay.ui.Button]
           Element.validate() [class tripleplay.ui.Button]
           Element.validate() [class tripleplay.ui.Button]
             Element.layout() [class tripleplay.ui.Button]
-            Element.layout() instantiate a background
- Game.Default.paint()
-    Element.validate() [class tripleplay.ui.Root]
+            Element.layout() instantiate a background      //<--------- the mouse up effect
+              TextWidget.updateTextGlyph()
  Game.Default.paint()
     Element.validate() [class tripleplay.ui.Root]
 ```
