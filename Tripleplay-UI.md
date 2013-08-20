@@ -91,47 +91,9 @@ I've done some very light searching for more complex examples of combining strea
 
 ####Part 3
 
-```java
-root.pack();
-```
-	
-root.pack() then
-* calls root.pack(0,0) which sets the preferredSize of the root to (0,0) _What does that mean?_ 
-* then pack calls .setSize(0,0) _Why 0,0? Does this make sense?_
-* then setSize() calls invalidate() which sets a VALID flag to false. (Love the way these flags are implemented, awesome pattern!)
-* apon which invalidate sets preferredSize to null! Nothing like destroying objects one has just created...
+So I had initially been exploring the code, stepping into things, trying to keep the whole story in my head. It was too hard and error prone, so with the help of [this helper script](https://gist.github.com/dmg46664/6280449) to indent the stack-trace and a whole lot of breakpoints, I avoided the tediousness and came out with something more meaningful at a glance.
 
-So basically pack, sets the size of the root to (0,0) and makes it invalid. Still not much has happened yet. 
-
-Note, none of the children widgets have thus far been laid out.
-
-```java
-	@Override
-	public void update(int delta) {
-		clock.update(delta);
-		iface.update(delta);
-
-	}
-```
-Next we have iface.update(), but since the example above puts no tasks onto the interface, this update call is of no use to to us. Still nothing has happened. The saga continues in part 4.
-
-####Part 4
-
-```java
-	@Override
-	public void paint(float alpha) {
-		clock.paint(alpha);
-		iface.paint(clock);
-	}
-```
-
-The meat of the layout happens in .paint().
-* First it makes sure that all the roots are valid by calling root.validate() for each root.
-* This in turn calls Element.layout() on our root if the state of the root is invalid (which is the case for our example).
-
-If the .paint() is just meat, then the **Element.layout()** is prime steak. 
-* It is responsible for creating the various kinds of backgrounds for all subclasses of Element. 
-* It also creates a LayoutData. As mentioned above, LayoutData is kind of an instantiation of a Layout, in so far as it has an actual field Background bg, which it can use for measurements.
+More to come...
 
 _Perhaps we need a section detailing how Background, Element._bginst, Background.Instance, ldata.bg, Ref<Background.Instance are put together?_
 
