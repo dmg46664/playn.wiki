@@ -93,22 +93,22 @@ I've done some very light searching for more complex examples of combining strea
 
 So I had initially been exploring the code, stepping into things, trying to keep the whole story in my head. It was too hard and error prone and the documentation I wrote at that point was flawed. So instead  with the help of [this helper script I wrote](https://gist.github.com/dmg46664/6280449) to indent the stack-trace and a whole lot of breakpoints, I avoided the tediousness and came out with something more meaningful at a glance.
 
-```
+```java
 Game.Default.init()
     Element Constructor [class tripleplay.ui.Root]
-   Element.invalidate()
+   Element.invalidate() [class tripleplay.ui.Root]
    Element Constructor [class tripleplay.ui.Group]
-     Element.invalidate()
-  Element.invalidate()
+     Element.invalidate() [class tripleplay.ui.Group]
+  Element.invalidate() [class tripleplay.ui.Root]
       Element Constructor [class tripleplay.ui.Button]
-    Element.invalidate()
-  Element.invalidate()
+    Element.invalidate() [class tripleplay.ui.Button]
+  Element.invalidate() [class tripleplay.ui.Group]
       Element Constructor [class tripleplay.ui.Button]
-    Element.invalidate()
-  Element.invalidate()
+    Element.invalidate() [class tripleplay.ui.Button]
+  Element.invalidate() [class tripleplay.ui.Group]
       Element Constructor [class tripleplay.ui.Button]
-    Element.invalidate()
-  Element.invalidate()
+    Element.invalidate() [class tripleplay.ui.Button]
+  Element.invalidate() [class tripleplay.ui.Group]
  Root.pack()
     Element.preferredSize (start) currently has a null value
      Element.computeSize() [class tripleplay.ui.Root] Insets:0.0,0.0
@@ -138,7 +138,7 @@ Game.Default.init()
                 Element.preferredSize() (end)  [class tripleplay.ui.Button]  Hint: 0.0, 0.0 Size:25.0,29.0
           Element.preferredSize() (end)  [class tripleplay.ui.Group]  Hint: 0.0, 0.0 Size:84.0,29.0
     Element.preferredSize() (end)  [class tripleplay.ui.Root]  Hint: 0.0, 0.0 Size:84.0,29.0
-    Element.invalidate()
+    Element.invalidate() [class tripleplay.ui.Root]
 ```
 
 Then when the paint method is called, the actual layout begins.
