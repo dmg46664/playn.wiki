@@ -10,6 +10,8 @@ The TriplePlay UI system is designed to provide standardized widgets and layouts
 ##Understanding tripleplay.ui.Root
 The Root element represents the top of a discrete hierarchy and can be thought of similarly  to the RootPanel in GWT. The Root acts simlarly to the Group below in that it also operates with a provided Layout policy.
 
+The root [will intercept](https://groups.google.com/forum/#!searchin/playn/preferredsize/playn/tHOvwV9spmc/FqURW31jsAYJ) all pointer events in its bounds, but it shouldn't mess with pointer events outside its bounds. Call root.pack() to pack the max bounds for interception.
+
 ##Understanding tripleplay.ui.Interface
 The interface object is needed to marshal all the time related “events” of all the root panels it’s created and for all of their children. As such, it provides an Animator instance (refer to above) that all the sub elements will use for their animations(see tripleplay.ui.Menu for an example), and also provides a similar style Task mechanism that elements can use to make use of the update-loop until such time as the Task completes.
 
