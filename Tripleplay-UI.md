@@ -83,13 +83,13 @@ root.pack();
 ```
 What exactly is happening here? We do know that the layerings/styles etc of the button have not been manifested yet (except for the icon which would have been created as a layer).
 
-If this stuff here looks freaky apon inspection... it's because it is! You'll see lots of [UnitSlots in the tripleplay ui code which hark from the react library](https://github.com/threerings/react/wiki). [Here is an overview guide]() and there are also some youtube vids if you search for them. The value of [functional-reactive-programming... I'm not quite sure yet. More research needed](http://stackoverflow.com/questions/13341937/whats-the-status-of-current-functional-reactive-programming-implementations)
+If this stuff here looks freaky apon inspection... it's because it is! You'll see lots of [UnitSlots in the tripleplay ui code which hark from the react library](https://github.com/threerings/react/wiki). [Here is an overview guide]() and there are also some youtube vids if you search for them. Functional-reactive-programming does indeed seem an interesting technology.
 
 From a cheat sheet perspective, always remember that there are types of objects that emit events: Signals emit one time events. Values emit events when their value gets changed. 
 
 Then there are Slots which listen for events and let you run some specific code (a handler).
 
-I've done some very light searching for more complex examples of combining streams of events, but can't find anything very telling. At the moment React looks like it's being used as a potentially more powerful version of a simple event handling system.
+I've done some very light searching for more complex examples, but can't find any. I imagine the most interesting examples are in the games that threerings ships ;-)
 
 ####Part 3
 
