@@ -57,4 +57,31 @@ Remember that an element can have different styles associated with different mod
 
 ##Understanding the layout
 
-[See this page](https://github.com/dmg46664/playn/wiki/Tripleplay-UI-Layout)
+[See this page](https://github.com/dmg46664/playn/wiki/Tripleplay-UI-Layout) for a walkthrough of the flow of what happens in TPUI under the hood.
+
+## Common Tasks
+
+### Transparent Backgrounds
+
+[Stackoverflow link](http://stackoverflow.com/questions/9242473/tripleplay-button-image-button-with-transparent-background)
+
+###Changing the colour of font buttons
+
+Buttons inherit from TextWidget. TextWidget's define a Style COLOR, so setting the text colour is as easy as
+```
+button.addStyles(Styles.make(Style.COLOR.is(mycolour)));
+```
+
+###Changing the font size of a button, and adding font drop shadow
+
+Again, Button inherits from TextWidget, TextWidget has a TextLayoutData to handle the final instantiation of its styles and other layout data. TextLayoutData is responsible for doing cool things with text. Its two main responsibilities are for executing a TextFormat and an EffectRenderer. These aren't classes, they are conceptual processes that happen on the text. The text format consists chiefly of the style Style.FONT. Given that the rendering of text happens by the underlying framework, it's convenient to have the FONT represent by the typefont and the size in one go like so
+
+```java
+.add(Style.FONT.is(PlayN.graphics().createFont("Helvetica", Font.Style.PLAIN, 16)));
+```
+
+The dropshadow would be created by 
+
+```java
+.add(Style.TEXT_EFFECT.shadow))
+```
