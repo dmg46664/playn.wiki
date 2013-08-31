@@ -30,6 +30,19 @@ in question. Actually this happens as the LayoutData instance is created, pre-co
 for a Button this would happen when it's TextLayoutData is created.
 ```
 
+Your actual decisions for what styles to use are stored as bindings.
+```java
+//pseudocode
+Style SHINEY_COLOUR = new Style<Integer>()
+...
+int red = ColorUtil.rgb(255,0,0); //red
+mywidget.getStyles().add(new Bindings<int>(SHINEY_COLOUR, red));
+//or more easily as
+mywidget.getStyles().add(SHINEY_COLOUR.is(red));
+```
+
+In order to find the right binding at rendering/creation time, TP has to produce a key in order to match for that binding given the various possible modes that an element can be in. These modes like SELECTED and DISABLED, affect which binding must be chosen.
+
 ##Understanding the layout
 
 [See this page](https://github.com/dmg46664/playn/wiki/Tripleplay-UI-Layout)
