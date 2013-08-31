@@ -21,7 +21,11 @@ Are you supposed to only create one interface? Ideally yes, but if you have sepa
 As is described in the documentation, the Group element is used for containing other elements and laying them out according to a layout-policy.
 
 ##Making sense of Style, Styles and Stylesheet :
-The styles mechanism in tripleplay is similar, but not exactly the same as CSS. Every property of an element that is considered a style of that element, is represented by an instance of the Style class. The sum collection of styles that happen to be set for an element is represented by an instance of Styles. A collection of Styles for various kinds of elements (or for various elements??) is represented by a Stylesheet. 
+The styles mechanism in tripleplay is similar, but not exactly the same as CSS. Every property of an element that is considered a style of that element, is represented by an instance of the Style class. The sum collection of styles that happen to be set for an element is represented by an instance of Styles. A collection of Styles for various kinds of elements (or for various elements??) is represented by a Stylesheet.
+
+```
+Implementation note: All the styles for a particular element are calculated when its LayoutData is calculated. This traverses up the element hierarchy seeing which styles are applied to the widget in question.
+```
 
 ##Understanding the layout
 
