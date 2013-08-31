@@ -36,12 +36,12 @@ Your actual decisions for what styles to use are stored as bindings.
 Style SHINEY_COLOUR = new Style<Integer>()
 ...
 int red = ColorUtil.rgb(255,0,0); //red
-mywidget.getStyles().add(new Bindings<Integer>(SHINEY_COLOUR, red));
+mywidget.getStyles().add(new Style.Binding<Integer>(SHINEY_COLOUR, red));
 //or more easily as
 mywidget.getStyles().add(SHINEY_COLOUR.is(red));
 ```
 
-In order to find the right binding at rendering/creation time, TP has to produce a key in order to match for that binding given the various possible modes that an element can be in. These modes like SELECTED and DISABLED, affect which binding must be chosen.
+Remember that an element can have different styles associated with different modes (SELECTED, DISABLED, etc). In order to find the right binding at rendering/creation time, TP has to produce a second binding: Styles.Binding (plural), in order to store all the separate individual Style.Binding's listed.
 
 ##Understanding the layout
 
