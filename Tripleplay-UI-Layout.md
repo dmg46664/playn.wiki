@@ -1,4 +1,3 @@
-##Understanding tripleplay.ui.Layout
 Layouts of any UI framework can be confusing, depending on your expectation, given other systems you may have used. Use the BoundaryDrawer.java tool (haven't yet posted it, it draws nested groups in different colours), to demonstrate how your code displays the Roots, Groups and different types of layers.
 
 Tripleplay uses the Layout class to define a set of constraints (layout policy).
