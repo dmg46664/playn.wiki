@@ -26,7 +26,7 @@ The styles mechanism in tripleplay is similar, but not exactly the same as CSS. 
 ```
 Implementation note: All the styles for a particular element are calculated when its LayoutData is
 calculated. This traverses up the element hierarchy seeing which styles are applied to the widget
-in question.
+in question. Actually this happens as the LayoutData instance is created, pre-constructor. So for a Button this would happen when it's TextLayoutData is created.
 ```
 
 ##Understanding the layout
