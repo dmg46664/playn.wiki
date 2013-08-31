@@ -83,5 +83,8 @@ Again, Button inherits from TextWidget, TextWidget has a TextLayoutData to handl
 The dropshadow would be created by 
 
 ```java
-.add(Style.TEXT_EFFECT.shadow))
+.add(Style.TEXT_EFFECT.shadow)				.add(Style.SHADOW.is(0x20000000)).add(Style.SHADOW_X.is(1f)).add(Style.SHADOW_Y.is(1f)))
 ```
+TEXT_EFFECT enables the effect, the rest determine the colour and offsets of the shadow.
+
+More text effects can be seen by looking at the Style class.
