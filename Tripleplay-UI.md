@@ -36,7 +36,7 @@ Your actual decisions for what styles to use are stored as bindings.
 Style SHINEY_COLOUR = new Style<Integer>()
 ...
 int red = ColorUtil.rgb(255,0,0); //red
-mywidget.getStyles().add(new Bindings<int>(SHINEY_COLOUR, red));
+mywidget.getStyles().add(new Bindings<Integer>(SHINEY_COLOUR, red));
 //or more easily as
 mywidget.getStyles().add(SHINEY_COLOUR.is(red));
 ```
