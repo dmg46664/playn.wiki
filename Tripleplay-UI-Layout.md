@@ -3,9 +3,7 @@ Layouts of any UI framework can be confusing, depending on your expectation, giv
 Tripleplay uses the Layout class to define a set of constraints (layout policy).
 It then has a LayoutData which as far as I can tell is kind of an *instantiation* of a particular Layout which is responsible for computing the size of that element/group given it's context.
 
-_?? How does preferredSize affect things ??_
-
-_?? How does validation? computeSize()? layout()? affect things ??_
+[Here's Michael's explanation of the mechanics](https://groups.google.com/d/msg/playn/2g5yLWFefHU/IA-Vl40042UJ), which can be supplemented by these notes. Especially the stacktrace logging further down on the page.
 
 ####Example part 1.
 Let's start with an example.
