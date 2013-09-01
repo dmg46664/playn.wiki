@@ -179,7 +179,7 @@ Here all the layout is done, and at the end the actual ui playn elements are act
 
 After that it's merely painting, checking for validation with nothing to do.
 
-If you press down on a button the following happens.
+If you press down on a button the following happens. Remember that calling invalidate on an element only removes it's _preferredSize. The layoutdata _ldata associated with the element is only removed after a successful layout or in some other outlier cases.
 
 ```java
 JavaPointer.onMouseDown()
