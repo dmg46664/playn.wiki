@@ -24,7 +24,7 @@ As is described in the documentation, the Group element is used for containing o
 The styles mechanism in tripleplay is similar, but not exactly the same as CSS. Every property of an element that is considered a style of that element, is represented by an instance of the Style class. The sum collection of styles that happen to be set for an element is represented by an instance of Styles. A collection of Styles for various classes and modes of elements is represented by a Stylesheet (not for various instances of elements, there is currently no equivalent of CSS selectors).
 
 ```
-Implementation note: All the styles for a particular element are calculated when its LayoutData is
+Implementation note: Styles are resolved by calling resolveStyle. For example for the background, the style for a particular element is calculated when its LayoutData is
 calculated. This traverses up the element hierarchy seeing which styles are applied to the widget
 in question. Actually this happens as the LayoutData instance is created, pre-constructor. So 
 for a Button this would happen when it's TextLayoutData is created.
