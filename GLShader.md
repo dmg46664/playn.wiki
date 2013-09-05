@@ -109,7 +109,7 @@ One thing to notice about these PlayN Buffers, is that although it appears that 
 
 Perhaps you're like me and although you're familiar with OpenGL you generally don't use it everyday. It's not much fun trying to figure out two apis simultaneously. If this is the case, here's a version of ParticleCore with pretty fleshed out comments to serve as a reminder guide of what is going on.
 
-[Link]
+[Link to an older version of particle shader](https://gist.github.com/dmg46664/6456503). The new version makes extends one of the common playn shaders which makes for less code.
 
 ## A section about Attributes.
 
