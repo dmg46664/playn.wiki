@@ -24,12 +24,13 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
 * [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
 
-## TriplePlay
+## TriplePlay, and layout issues.
 
 ![I am the great cornholio](http://cdn.memegenerator.net/instances/250x250/21764798.jpg)
 
 * [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide), basically you shouldn't be writing your own scheduler. [guide]
 * [Tripleplay UI](https://github.com/dmg46664/playn/wiki/Tripleplay-UI), this guide is a work in progress. [guide]
+* [Multi font layouts](https://groups.google.com/forum/#!topic/playn/zcHm4rztKmo), and [source](https://gist.github.com/davidjurgens/6457046). [forum]
 
 ## Open GL
 
