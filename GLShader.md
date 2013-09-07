@@ -18,7 +18,7 @@ To the rescue is PlayN's GLShader class. It was built to abstract away the resou
 
 ## extend GLShader
 
-We'll iterate towards a final solution. To get an idea of what's going on, have YourShader extend GLShader. Now it will need to prepare either a ColorCore or TextureCore depending on how you intend to use it (Is your immediatelayer going to behave more like an ImageLayer or CanvasLayer?) -FACT CHECK needed-.
+We'll iterate towards a final solution. To get an idea of what's going on, have YourShader extend GLShader. Now it will need to prepare either a ColorCore or TextureCore depending on how you intend to use it.
 
 Let's assume you're creating a ColorCore. 
 Inside YourShader you'll have
