@@ -51,6 +51,10 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [flump](http://threerings.github.io/flump/), flash based animation framework [link]
 * [flumpkit](https://github.com/dmg46664/flumpkit), flump tools for blender and gimp [link]
 
+##Resources
+
+* [FontAwesome](http://fortawesome.github.io/Font-Awesome/). Free icons for use in your game.
+
 ##Helpful articles
 
 * [Summary of java gaming libraries in the playn ecosystem](http://paulgestwicki.blogspot.com/2013/06/helpful-java-libraries-notes-from-my.html) [blog]
