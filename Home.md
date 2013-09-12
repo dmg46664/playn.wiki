@@ -23,6 +23,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [Game.Default and Clock](https://groups.google.com/forum/#!topic/playn/618W27Ia-s4) when the Clock was added [forum]
 * [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
 * [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
+* [This answer explains efficient rendering](http://stackoverflow.com/questions/14727250/playn-webgl-perfomance-for-canvas/15282609#15282609), make sure you understand the [performance test](http://samskivert.com/playn/perf-test/) mentioned in the comments, for which clicking on the stats pane increases the stress. [stackoverflow]
 
 ## TriplePlay, and layout issues.
 
