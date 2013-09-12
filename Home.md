@@ -20,7 +20,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 ## GameLoop/Layers advice
 
 * [Game Loop Explanation](https://code.google.com/p/playn/wiki/GameLoop) before the Clock was added [official]
-* [Game.Default and Clock](https://groups.google.com/forum/#!topic/playn/618W27Ia-s4) when the Clock was added [forum]
+* [Game.Default and Clock](https://groups.google.com/forum/#!topic/playn/618W27Ia-s4) when the Clock was added [forum] Just note that the updateRate taken by Game.Default is really an updateInterval and its units are in milliseconds, not a rate in times per second.
 * [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
 * [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
 * [This answer explains efficient rendering](http://stackoverflow.com/questions/14727250/playn-webgl-perfomance-for-canvas/15282609#15282609), make sure you understand the [performance test](http://samskivert.com/playn/perf-test/) mentioned in the comments, for which clicking on the stats pane increases the stress. [stackoverflow]
@@ -32,6 +32,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [Tripleplay Animator Guide](https://github.com/dmg46664/playn/wiki/Tripleplay-Animator-Guide), basically you shouldn't be writing your own scheduler. [guide]
 * [Tripleplay UI](https://github.com/dmg46664/playn/wiki/Tripleplay-UI), this guide is a work in progress. [guide]
 * [Multi font layouts](https://groups.google.com/forum/#!topic/playn/zcHm4rztKmo), and [source](https://gist.github.com/davidjurgens/6457046). [forum]
+* Animating widgets with [Migraine and MigLayout](https://github.com/dmg46664/migraine) [link]
 
 ## Open GL
 
