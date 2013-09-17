@@ -24,6 +24,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [Efficient update strategy](https://groups.google.com/forum/#!topic/playn/KSk-d3kgvk4) [forum]
 * [Sprite Sheets](https://groups.google.com/forum/#!topic/playn/XDehpNYdxfg) [forum]
 * [This answer explains efficient rendering](http://stackoverflow.com/questions/14727250/playn-webgl-perfomance-for-canvas/15282609#15282609), make sure you understand the [performance test](http://samskivert.com/playn/perf-test/) mentioned in the comments, for which clicking on the stats pane increases the stress. [stackoverflow]
+* [Optimising ImmediateLayer drawing on Android for HTC desire](http://stackoverflow.com/questions/11779919/low-framerate-on-android-using-immediatelayer-and-weird-playn-log-message) [stackoverflow].
 
 ## TriplePlay, and layout issues.
 
