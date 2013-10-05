@@ -40,6 +40,11 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 
 * [GLShader](https://github.com/dmg46664/playn/wiki/GLShader), understanding how to do some of your own gl drawing within the PlayN framework [guide]
 
+##HTML/GWT
+
+Gotchas
+* [Cookies must be enabled to run playn](https://groups.google.com/forum/#!topic/playn/cTICCSs-qCg)
+
 ##Sound
 
 * [Sound management problems](https://groups.google.com/forum/#!topic/playn/ELJDgcuzT4Y) [forum]
