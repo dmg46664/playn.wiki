@@ -42,6 +42,8 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 
 ##HTML/GWT
 
+* [Speeding up javascript compile times for GWT](http://www.gamefromscratch.com/post/2013/10/07/Speeding-up-GWT-compilation-speeds-in-a-LibGDX-project.aspx) [libgdx article]
+
 Gotchas
 * [Cookies must be enabled to run playn](https://groups.google.com/forum/#!topic/playn/cTICCSs-qCg)
 
