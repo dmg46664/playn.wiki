@@ -13,7 +13,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 ## Simple Tasks
 
 * [Changing Screensize](https://groups.google.com/forum/#!topic/playn/qY8m_HajJNw) [forum]
-* [Loading custom resources](https://groups.google.com/forum/#!topic/playn/cEqoPl_bnU8) [forum]
+* [Loading custom resources](https://groups.google.com/forum/#!topic/playn/cEqoPl_bnU8) and a [discussion about storage](https://groups.google.com/forum/#!topic/playn/DHskt4xPboU) [forum]
 * [Exiting the app](https://groups.google.com/forum/#!topic/playn/yVvEALcdOwQ) [forum] [more](https://groups.google.com/forum/#!searchin/playn/exit$20quit)
 * [Loading custom fonts](http://stackoverflow.com/questions/10309227/for-playn-can-someone-provide-a-simple-code-example-showing-how-to-load-a-font) [stackoverflow]
 
