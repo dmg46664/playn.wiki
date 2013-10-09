@@ -69,3 +69,6 @@ Gotchas
 ##Helpful articles
 
 * [Summary of java gaming libraries in the playn ecosystem](http://paulgestwicki.blogspot.com/2013/06/helpful-java-libraries-notes-from-my.html) [blog]
+
+##Open Issues
+* [PlayN Issues](https://github.com/threerings/playn/issues?page=1&state=open)
