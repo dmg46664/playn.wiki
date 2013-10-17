@@ -57,6 +57,10 @@ Gotchas
 * [iOS Achievements](https://groups.google.com/forum/#!topic/playn/yq9hCKWoDwg) [forum]
 * [Flurry integration](https://groups.google.com/forum/#!topic/playn/ltXaat-Qwr4) [forum]
 
+##AppEngine
+
+* [App engine deployment - jar too big](https://groups.google.com/forum/#!topic/playn/6P3K_Z3_MC8) [forum]
+
 ##Tools
 
 * [flump](http://threerings.github.io/flump/), flash based animation framework [link]
