@@ -26,7 +26,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [This answer explains efficient rendering](http://stackoverflow.com/questions/14727250/playn-webgl-perfomance-for-canvas/15282609#15282609), make sure you understand the [performance test](http://samskivert.com/playn/perf-test/) mentioned in the comments, for which clicking on the stats pane increases the stress. [stackoverflow]
 * [Optimising ImmediateLayer drawing on Android for HTC desire](http://stackoverflow.com/questions/11779919/low-framerate-on-android-using-immediatelayer-and-weird-playn-log-message) [stackoverflow].
 * [Understanding 2 thread rendering for game development on android in general](http://stackoverflow.com/questions/14077403/android-game-loop-vs-updating-in-the-rendering-thread). Not PlayN specific [stackoverflow]
-*[History of smooth/fluent framerate issues](https://groups.google.com/forum/#!searchin/playn/scroll$20smooth/playn/qWbHNGzsDTs/NhWcdBWk7xAJ) [forum]
+* [History of smooth/fluent framerate issues](https://groups.google.com/forum/#!searchin/playn/scroll$20smooth/playn/qWbHNGzsDTs/NhWcdBWk7xAJ) [forum]
 
 ## TriplePlay, and layout issues.
 
