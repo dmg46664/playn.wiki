@@ -66,6 +66,7 @@ Gotchas
 
 * [flump](http://threerings.github.io/flump/), flash based animation framework [link]
 * [flumpkit](https://github.com/dmg46664/flumpkit), flump tools for blender and gimp [link]
+* [parse.com api](https://groups.google.com/forum/#!topic/playn/GVZSM3wSXNI) [forum]
 
 ##Resources
 
