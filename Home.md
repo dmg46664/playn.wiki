@@ -36,6 +36,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * [Tripleplay UI](https://github.com/dmg46664/playn/wiki/Tripleplay-UI), this guide is a work in progress. [guide]
 * [Multi font layouts](https://groups.google.com/forum/#!topic/playn/zcHm4rztKmo), and [source](https://gist.github.com/davidjurgens/6457046). [forum]
 * Animating widgets with [Migraine and MigLayout](https://github.com/dmg46664/migraine) [link]
+* [Image scaling with UI](https://groups.google.com/d/msg/playn/GmD33dFGD60/Qb2ctTPmo4UJ) [forum]
 
 ## Open GL
 
