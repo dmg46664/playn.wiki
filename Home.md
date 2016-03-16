@@ -38,6 +38,11 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 * Animating widgets with [Migraine and MigLayout](https://github.com/dmg46664/migraine) [link]
 * [Image scaling with UI](https://groups.google.com/d/msg/playn/GmD33dFGD60/Qb2ctTPmo4UJ) [forum]
 
+## Physics
+
+* [Box2D to use JBox2D](https://groups.google.com/forum/#!searchin/playn/box2d/playn/FSL-tGPuKsE/r8dey4MQJNcJ)
+* [Pea sample code](https://github.com/playn/playn-samples/blob/master/physics/core/src/main/java/physics/core/entities/Pea.java)
+
 ## Open GL
 
 * [GLShader](https://github.com/dmg46664/playn/wiki/GLShader), understanding how to do some of your own gl drawing within the PlayN framework [guide]
