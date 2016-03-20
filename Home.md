@@ -41,7 +41,7 @@ Here is also an index of the [official PlayN Wiki](https://code.google.com/p/pla
 ## Physics
 
 * [Box2D to use JBox2D](https://groups.google.com/forum/#!searchin/playn/box2d/playn/FSL-tGPuKsE/r8dey4MQJNcJ)
-* [Pea sample code](https://github.com/playn/playn-samples/blob/master/physics/core/src/main/java/physics/core/entities/Pea.java) and [PeaWorld|https://github.com/playn/playn-samples/blob/master/physics/core/src/main/java/physics/core/PeaWorld.java]. Note that unit of box2d expects is seconds. Millis will render your simulation static.
+* [Pea sample code](https://github.com/playn/playn-samples/blob/master/physics/core/src/main/java/physics/core/entities/Pea.java) and [PeaWorld|https://github.com/playn/playn-samples/blob/master/physics/core/src/main/java/physics/core/PeaWorld.java]. Note that unit of box2d expects is seconds. Millis will render your simulation static with incorrect levels of linear dampening.
 
 ## Open GL
 
